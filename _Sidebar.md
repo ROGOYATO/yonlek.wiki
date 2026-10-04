@@ -21,3 +21,7 @@
 - [[Geliştirme ve TDD|TR-Development-and-TDD]]
 - [[Arayüz ve Ekran Görüntüleri|TR-UI-and-Screenshots]]
 - [[Yol Haritası|TR-Roadmap]]
+
+### Lifecycle
+* [Bulk Task Lifecycle](Bulk-Task-Lifecycle)
+* [Toplu Görev Yaşam Döngüsü](TR-Bulk-Task-Lifecycle)

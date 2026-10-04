@@ -1,16 +1,24 @@
 # Data Model
 
-Major browser-local Workspace records currently include:
+**English** · [[Türkçe|TR-Data-Model]]
 
-- Projects, Areas, Lists, Tasks, subtasks, Checklists
-- Tags, People/assignees, Custom Fields
-- Task relationships and archive lifecycle
-- Activity History
-- Automations
-- Goals and Goal-to-Task links
-- Knowledge documents (
-ote / doc, optional Project link, source-of-truth marker)
+`mermaid
+flowchart LR
+    Workspace --> Area
+    Workspace --> Project
+    Project --> List
+    Project --> Task
+    Task --> Subtask
+    Task --> Checklist
+    Workspace --> Tag
+    Workspace --> Person
+    Workspace --> CustomField[Custom Field]
+    Workspace --> Relationship[Task Relationship]
+    Workspace --> Automation
+    Workspace --> Goal
+    Workspace --> Knowledge[Knowledge Document]
+`
 
-Knowledge documents are grouped in the browser as Notes, Docs, or Wiki. Source-of-truth is stored on the document; visible section membership is derived.
+Major Workspace records include Projects, Areas, Lists, Tasks/Subtasks, Checklists, Tags, local People/assignees, Custom Fields, Task relationships, Activity History, Automations, Goals, and Knowledge documents.
 
-For exact fields and invariants, use [FEATURES.md](https://github.com/ROGOYATO/yonlek/blob/main/FEATURES.md) and the domain source/tests in the repository.
+For exact fields and invariants, use [FEATURES.md](https://github.com/ROGOYATO/yonlek/blob/main/FEATURES.md) and the domain source/tests.

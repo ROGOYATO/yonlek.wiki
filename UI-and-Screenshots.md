@@ -1,22 +1,14 @@
 # UI and Screenshots
 
-UI screenshots are generated from the production Vite build with demo Workspace data outside the repository source tree. Screenshot fixture code is not committed.
+**English** · [[Türkçe|TR-UI-and-Screenshots]]
 
-The TDD 356-360 runner writes local PNGs under:
+UI screenshots are generated from the production Vite build using demo Workspace data outside committed source/tests.
 
-`	ext
-Downloads/yonlek-ui-snapshots/tdd-356-360-<commit>/
-`
+The Wiki keeps representative confirmed-live captures:
 
-When those screenshots are available during wiki publishing, this page embeds the latest overview, Dashboard, and Notes/Docs/Wiki captures.
-## Workspace overview
+- ![Workspace overview](ui-overview.png)
+- ![Dashboard](ui-dashboard.png)
+- ![Notes Docs Wiki](ui-notes-docs-wiki.png)
+- ![Task relationships](ui-task-relationships.png)
 
-![Workspace overview](ui-overview.png)
-
-## Dashboard
-
-![Dashboard](ui-dashboard.png)
-
-## Notes / Docs / Wiki
-
-![Notes Docs Wiki](ui-notes-docs-wiki.png)
+A missing image simply means that capture has not yet been published from the relevant successful UI batch.

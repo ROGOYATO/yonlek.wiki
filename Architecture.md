@@ -1,24 +1,21 @@
 # Architecture
 
-Current browser-local flow:
+**English** · [[Türkçe|TR-Architecture]]
 
-`	ext
-BrowserApp
-  -> WorkspaceRoot
-     -> UI panels / views
-     -> WorkspaceCommands
-        -> WorkspaceStore
-           -> domain reducer / invariants
-           -> versioned browser persistence
-
-Workspace state
-  -> pure reporting derivation
-     -> pure Dashboard view model
-        -> DashboardPanel
+`mermaid
+flowchart TD
+    Browser[BrowserApp] --> Root[WorkspaceRoot]
+    Root --> Views[Views and UI panels]
+    Views --> Commands[WorkspaceCommands]
+    Commands --> Store[WorkspaceStore]
+    Store --> Domain[Domain reducer and invariants]
+    Store --> Persistence[Versioned browser persistence]
+    Store --> Reporting[Pure reporting]
+    Reporting --> Dashboard[Dashboard view model]
 `
 
-The domain layer owns validation and mutation semantics. UI components call WorkspaceCommands; they do not write storage directly. Derived Dashboard and Knowledge section presentation are not persisted.
+The domain owns validation and mutation semantics. UI components call WorkspaceCommands; they do not write Workspace storage directly. Reporting, Dashboard values, Knowledge section grouping, and relationship summaries are derived.
 
-The server/account/sync/database phase is intentionally deferred until the browser-local roadmap is complete and the full data model is reviewed again.
+The server/account/sync/database phase remains deferred until the browser-local roadmap is complete and the finished data model is reviewed again.
 
-See [CONTRIBUTING.md](https://github.com/ROGOYATO/yonlek/blob/main/CONTRIBUTING.md) for the exact architectural contracts.
+See [CONTRIBUTING.md](https://github.com/ROGOYATO/yonlek/blob/main/CONTRIBUTING.md) for the exact engineering contracts.

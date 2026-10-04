@@ -1,27 +1,30 @@
 # Yönlek
 
-Yönlek is a browser-local workspace/productivity application being built with strict test-first development.
+**English** · [[Türkçe|TR-Home]]
 
-**Current main commit:** `a9bc3670323b6050c3a8b2e53f3e0b933b27f362`  
-**Browser-local roadmap:** TDD 360 / 465 (77.4%)
+Yönlek is a browser-local work-management application being developed with strict test-first development.
+
+**Current main commit:** `5827cc4e4b3e5c88c09a14451d53519272eaa9f6`  
+**Browser-local roadmap:** TDD 365 / 465 (78.5%)
 
 ## Start here
 
 - [[Architecture]]
 - [[Data Model]]
 - [[Features]]
+- [[Task Relationships]]
 - [[Persistence]]
 - [[Development and TDD]]
 - [[UI and Screenshots]]
 - [[Roadmap]]
 
-## Authoritative engineering records
+## Documentation rule
 
-The wiki is a readable navigation layer, not a second source of truth. The versioned repository documents remain authoritative:
+The Wiki is the public, readable documentation layer. The versioned repository records remain authoritative:
 
 - [README.md](https://github.com/ROGOYATO/yonlek/blob/main/README.md)
 - [FEATURES.md](https://github.com/ROGOYATO/yonlek/blob/main/FEATURES.md)
 - [TDD_LOG.md](https://github.com/ROGOYATO/yonlek/blob/main/TDD_LOG.md)
 - [CONTRIBUTING.md](https://github.com/ROGOYATO/yonlek/blob/main/CONTRIBUTING.md)
 
-When wiki text and a versioned repository document disagree, use the repository document at the relevant commit.
+If Wiki text and repository documentation disagree, use the repository document at the relevant commit.

@@ -1,7 +1,19 @@
 # Features
 
-This page is intentionally high level. The canonical checklist is [FEATURES.md](https://github.com/ROGOYATO/yonlek/blob/main/FEATURES.md).
+**English** · [[Türkçe|TR-Features]]
 
-Implemented areas include Project/Task organization, multiple Task views, filtering/sorting/grouping, templates, bulk actions, recurrence, estimates/time tracking, attachment metadata, archive/history, backup import/export, Automations, Goals, reporting/Dashboard, and browser-local Notes/Docs/Wiki.
+The canonical implementation checklist is [FEATURES.md](https://github.com/ROGOYATO/yonlek/blob/main/FEATURES.md).
 
-Current status is derived from repository main at `a9bc367`.
+Implemented capability areas currently include:
+
+| Area | Current coverage |
+| --- | --- |
+| Work hierarchy | Area → Project → List → Task → Subtask |
+| Task data | status, priority, dates, description, checklist, tags, assignees, Custom Fields |
+| Views | List, Board, Table, Calendar, Timeline, Gantt foundation |
+| Productivity | saved filters/views, templates, bulk actions, recurrence, estimates, time tracking |
+| Graph | Blocks, Related, Duplicates, References |
+| Safety/recovery | strict persistence validation, archive lifecycle, backup import/export |
+| Higher-level | Automations, Goals, reporting/Dashboard, Notes/Docs/Wiki |
+
+Current status reflects repository main at `5827cc4`.

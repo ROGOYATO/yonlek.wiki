@@ -1,9 +1,9 @@
 # Persistence
 
-The browser-local product currently uses versioned local Workspace storage. Storage version remains **1** at the current checkpoint.
+**English** · [[Türkçe|TR-Persistence]]
 
-The persistence boundary validates the stored Workspace before accepting it. Browser view preferences are stored separately. Derived Dashboard values and derived Knowledge UI section membership are not persisted.
+Workspace storage remains **version 1**. The loader validates entity records, IDs, references, timestamps, hierarchy constraints, relationship semantics, and dependency cycles before exposing saved data.
 
-A server/database choice has **not** been locked. After the browser-local roadmap is complete, the product will be summarized again and the database will be selected from the actual final data model, query patterns, sync requirements, account model, and expected scale.
+View preferences are stored separately from durable Workspace state. Derived Dashboard values, Knowledge section membership, and relationship summaries are not persisted.
 
-See [README.md](https://github.com/ROGOYATO/yonlek/blob/main/README.md) and [CONTRIBUTING.md](https://github.com/ROGOYATO/yonlek/blob/main/CONTRIBUTING.md).
+A server/database choice is intentionally not locked yet. It will be selected after TDD 465 from the completed data model, query patterns, sync requirements, account model, and expected scale.

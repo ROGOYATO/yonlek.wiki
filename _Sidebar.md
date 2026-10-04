@@ -1,10 +1,23 @@
 **Yönlek**
 
+**English**
 - [[Home]]
 - [[Architecture]]
 - [[Data Model]]
 - [[Features]]
+- [[Task Relationships]]
 - [[Persistence]]
 - [[Development and TDD]]
 - [[UI and Screenshots]]
 - [[Roadmap]]
+
+**Türkçe**
+- [[Ana Sayfa|TR-Home]]
+- [[Mimari|TR-Architecture]]
+- [[Veri Modeli|TR-Data-Model]]
+- [[Özellikler|TR-Features]]
+- [[Görev İlişkileri|TR-Task-Relationships]]
+- [[Kalıcılık|TR-Persistence]]
+- [[Geliştirme ve TDD|TR-Development-and-TDD]]
+- [[Arayüz ve Ekran Görüntüleri|TR-UI-and-Screenshots]]
+- [[Yol Haritası|TR-Roadmap]]

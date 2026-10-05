@@ -31,3 +31,5 @@
 * [Toplu GÃ¶rev Tarihleri](TR-Bulk-Task-Dates)
 * [Bulk Tags and People](Bulk-Tags-and-People)
 * [Toplu Etiketler ve KiÅŸiler](TR-Bulk-Tags-and-People)
+* [Bulk Custom Field Values](Bulk-Custom-Field-Values)
+* [Toplu Ã–zel Alan DeÄŸerleri](TR-Bulk-Custom-Field-Values)

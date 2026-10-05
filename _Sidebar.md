@@ -27,3 +27,5 @@
 * [Toplu Görev Yaşam Döngüsü](TR-Bulk-Task-Lifecycle)
 * [Bulk Task Movement](Bulk-Task-Movement)
 * [Toplu GÃ¶rev TaÅŸÄ±ma](TR-Bulk-Task-Movement)
+* [Bulk Task Dates](Bulk-Task-Dates)
+* [Toplu GÃ¶rev Tarihleri](TR-Bulk-Task-Dates)

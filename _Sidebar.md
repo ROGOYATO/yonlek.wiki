@@ -25,3 +25,5 @@
 ### Lifecycle
 * [Bulk Task Lifecycle](Bulk-Task-Lifecycle)
 * [Toplu Görev Yaşam Döngüsü](TR-Bulk-Task-Lifecycle)
+* [Bulk Task Movement](Bulk-Task-Movement)
+* [Toplu GÃ¶rev TaÅŸÄ±ma](TR-Bulk-Task-Movement)

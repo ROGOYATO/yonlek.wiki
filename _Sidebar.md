@@ -29,3 +29,5 @@
 * [Toplu GÃ¶rev TaÅŸÄ±ma](TR-Bulk-Task-Movement)
 * [Bulk Task Dates](Bulk-Task-Dates)
 * [Toplu GÃ¶rev Tarihleri](TR-Bulk-Task-Dates)
+* [Bulk Tags and People](Bulk-Tags-and-People)
+* [Toplu Etiketler ve KiÅŸiler](TR-Bulk-Tags-and-People)
